@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#090909">
     <title>VELREYA – The Art of Being Unforgettable | Eau de Parfum</title>
-    <meta name="description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Discover the collection or curate a Discovery Set.">
+    <meta name="description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Try all twelve in the Discovery Set, choose four in a Combo, or find your 50ml signature.">
     <meta property="og:site_name" content="VELREYA">
     <meta property="og:title" content="VELREYA – The Art of Being Unforgettable | Eau de Parfum">
     <meta property="og:type" content="website">
-    <meta property="og:description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Discover the collection or curate a Discovery Set.">
+    <meta property="og:description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Try all twelve in the Discovery Set, choose four in a Combo, or find your 50ml signature.">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="VELREYA – The Art of Being Unforgettable | Eau de Parfum">
-    <meta name="twitter:description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Discover the collection or curate a Discovery Set.">
+    <meta name="twitter:description" content="VELREYA is a modern fragrance house — twelve Eau de Parfum creations, each with a personality of its own, made to be worn as your signature. Try all twelve in the Discovery Set, choose four in a Combo, or find your 50ml signature.">
 <style>
   
   :root {
@@ -1474,9 +1474,128 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   .bq-hero__swirl { opacity: .5; }
 }
 
+
+/* ===== Formats, Discovery Set, Combo, 50ml cards, static bag ===== */
+#fragrances, #ways, #discovery-set { scroll-margin-top: 110px; }
+.header .nav { gap: clamp(16px, 1.9vw, 38px); }
+.header .nav__link { white-space: nowrap; }
+@media (max-width: 1239px) {
+  .header .header__icons .head-link[data-search-open] { min-width: 0; border: 0; padding: 10px 0; }
+  .header .header__icons .head-link[data-search-open] span { display: none; }
+  .header .nav__link { font-size: 13px; }
+}
+.vd__stats li[hidden] { display: none; }
+.bq-topbar__right a { color: inherit; text-decoration: none; }
+.bq-topbar__right a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.bq-tile__meta { margin: 8px 0 0; display: flex; justify-content: center; align-items: center; gap: 10px; font-size: 14px; color: var(--bq-ink); }
+.bq-size { border: 1px solid var(--bq-line); padding: 1px 8px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+.bq-tile__price:empty { display: none; }
+.bq-tile__add { margin-top: 10px; width: 100%; padding: 11px 12px; border: 1px solid var(--bq-ink); background: #fff; color: var(--bq-ink); font: inherit; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: background .3s, color .3s; }
+.bq-tile__add:hover, .bq-tile__add:focus-visible { background: var(--bq-ink); color: #fff; }
+.bq-tile__also { margin: 8px 0 0; font-size: 12px; color: var(--bq-muted); }
+.bq-tile__also a { color: var(--bq-ink); text-decoration: underline; text-underline-offset: 2px; }
+
+.vf { margin-bottom: var(--bq-gap); }
+.vf__lead { margin: 0; color: var(--bq-muted); font-size: 15px; }
+.vf__cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.vf__card { position: relative; display: flex; flex-direction: column; background: var(--panel); }
+.vf__badge { position: absolute; top: 16px; left: 16px; z-index: 1; background: var(--bq-ink); color: #fff; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; padding: 5px 10px; }
+.vf__vis { height: 290px; display: flex; align-items: flex-end; justify-content: center; padding: 56px 18px 20px; gap: 6px; }
+.vf__vis img.bottle { width: auto; filter: drop-shadow(6px 12px 10px rgba(60, 40, 20, .18)); }
+.vf__vis--12 { flex-wrap: wrap; align-content: flex-end; gap: 4px 6px; padding-inline: 12%; }
+.vf__vis--12 img.bottle { height: 76px; flex: 0 0 auto; width: calc((100% - 30px) / 6); object-fit: contain; }
+.vf__vis--4 img.bottle { height: 150px; max-width: 23%; object-fit: contain; }
+.vf__vis--1 img.bottle { height: 225px; }
+.vf__body { flex: 1; display: flex; flex-direction: column; margin: 0 10px 10px; padding: 26px 26px 28px; background: #fff; }
+.vf__size { margin: 0; font-weight: 200; font-size: clamp(34px, 3vw, 42px); line-height: 1; color: var(--bq-ink); }
+.vf__size small { margin-left: 6px; font-size: 14px; font-weight: 300; color: var(--bq-muted); }
+.vf__name { margin: 14px 0 4px; font-weight: 400; font-size: 22px; color: var(--bq-ink); }
+.vf__for { margin: 0 0 14px; font-size: 14px; color: var(--bq-muted); }
+.vf__list { list-style: none; margin: 0 0 18px; padding: 0; font-size: 14px; }
+.vf__list li { padding: 7px 0; border-top: 1px solid var(--bq-line); }
+.vf__list li::before { content: '✓'; margin-right: 9px; color: #b0915b; }
+.vf__price { margin: auto 0 14px; font-size: 15px; color: var(--bq-ink); }
+.vf__cta { width: 100%; justify-content: center; }
+.vf__sizes { display: flex; justify-content: center; align-items: flex-end; gap: clamp(24px, 5vw, 56px); margin-top: 44px; }
+.vf__sizes-title { align-self: center; margin: 0 8px 0 0; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--bq-muted); }
+.vf__sz { display: grid; justify-items: center; gap: 2px; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--bq-ink); }
+.vf__sz small { font-size: 10px; letter-spacing: .08em; color: var(--bq-muted); text-transform: none; }
+.vf__sz img.bottle { width: auto; margin-bottom: 8px; filter: drop-shadow(4px 8px 6px rgba(60, 40, 20, .18)); }
+.vf__sz--8 img.bottle { height: 46px; }
+.vf__sz--20 img.bottle { height: 78px; }
+.vf__sz--50 img.bottle { height: 130px; }
+
+.vd { position: relative; margin-bottom: var(--bq-gap); padding: 90px 0; background: var(--panel); }
+.vd__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: center; }
+.vd__minis { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px 8px; }
+.vd__minis li { display: grid; justify-items: center; gap: 6px; font-size: 10px; letter-spacing: .14em; color: var(--bq-muted); }
+.vd__minis img.bottle { width: auto; height: 104px; filter: drop-shadow(5px 10px 8px rgba(60, 40, 20, .18)); }
+.vd__copy { display: grid; justify-items: start; gap: 16px; }
+.vd__text { margin: 0; max-width: 460px; font-size: 15px; color: var(--bq-text); }
+.vd__stats { list-style: none; margin: 4px 0 8px; padding: 0; display: flex; gap: 36px; }
+.vd__stats strong { display: block; font-weight: 200; font-size: 30px; color: var(--bq-ink); line-height: 1.1; }
+.vd__stats span { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--bq-muted); }
+.vd__alt { margin: 0; font-size: 14px; }
+.vd__alt a { color: var(--bq-ink); text-decoration: underline; text-underline-offset: 3px; }
+
+.atl__progress { display: inline-flex; gap: 5px; }
+.atl__progress i { width: 26px; height: 3px; background: rgba(0, 0, 0, .12); transition: background .4s; }
+.atl__progress i.is-on { background: var(--c-gold); }
+.atl__steps { list-style: none; margin: -12px 0 24px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.atl__steps li { background: #F7F0E3; padding: 12px 14px; font-size: 13px; color: var(--bq-ink); }
+.atl__steps b { display: block; font-weight: 400; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: #8D7458; }
+.atl__alt { margin: 14px 0 0; font-size: 13px; color: var(--bq-muted); }
+.atl__alt a { color: var(--bq-ink); text-decoration: underline; text-underline-offset: 3px; }
+.atl__bar-price:empty { display: none; }
+
+.sbag { display: flex; flex-direction: column; min-height: 100%; padding: 0 clamp(20px, 4vw, 56px) 24px; }
+.sbag__lines { list-style: none; margin: 0; padding: 0; flex: 1; }
+.sbag__line { display: grid; grid-template-columns: 74px 1fr auto; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--bq-line, rgba(0,0,0,.1)); align-items: start; }
+.sbag__media { position: relative; height: 96px; background: #F6F3F1; display: flex; align-items: center; justify-content: center; }
+.sbag__media img { height: 80px; width: auto; }
+.sbag__media b { position: absolute; right: 4px; bottom: 4px; background: #000; color: #fff; font-size: 10px; font-weight: 400; padding: 2px 6px; }
+.sbag__title { margin: 0; font-size: 16px; font-weight: 400; }
+.sbag__sub { margin: 2px 0 0; font-size: 13px; color: #6b6b6b; }
+.sbag__scents { margin: 4px 0 0; font-size: 12px; color: #6b6b6b; letter-spacing: .04em; }
+.sbag__qty { display: inline-flex; align-items: center; border: 1px solid rgba(0,0,0,.2); margin-top: 10px; }
+.sbag__qty button { width: 30px; height: 30px; border: 0; background: none; cursor: pointer; font: inherit; font-size: 16px; }
+.sbag__qty span { min-width: 24px; text-align: center; font-size: 14px; }
+.sbag__right { display: grid; justify-items: end; gap: 8px; font-size: 14px; }
+.sbag__rm { border: 0; background: none; padding: 0; font: inherit; font-size: 12px; text-decoration: underline; color: #6b6b6b; cursor: pointer; }
+.sbag__foot { padding: 20px 0 4px; display: grid; gap: 12px; }
+.sbag__total { display: flex; justify-content: space-between; font-size: 15px; }
+.sbag__checkout { width: 100%; padding: 15px; border: 0; background: #000; color: #fff; font: inherit; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+.sbag__note { margin: 0; font-size: 12px; color: #6b6b6b; text-align: center; }
+
+@media (max-width: 989px) {
+  .vf__cards { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+  .vf__vis { height: 250px; }
+  .vd { padding: 64px 0; }
+  .vd__grid { grid-template-columns: 1fr; }
+  .vd__minis img.bottle { height: 84px; }
+  .atl__steps { margin-top: 0; }
+}
+@media (max-width: 560px) {
+  .vd__minis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .vf__sizes { flex-wrap: wrap; }
+  .vf__sizes-title { width: 100%; text-align: center; margin: 0 0 4px; }
+  .atl__steps { grid-template-columns: 1fr; }
+  .atl__steps li { display: flex; gap: 10px; align-items: baseline; padding: 9px 12px; }
+  .atl__progress { display: none; }
+}
 </style>
 
     <script>window.VelreyaStatic = true;</script>
+    <script>
+      /* PRICES — set each to a number in rupees (e.g. 2499). null shows "Price coming soon". */
+      window.VelreyaPrices = { discovery: null, combo: null, single: null };
+      window.VelreyaFormats = {
+        discovery: { name: "Discovery Set", detail: "All 12 fragrances · 8ml each" },
+        combo: { name: "Combo", detail: "4 fragrances · 20ml each" },
+        single: { name: "Single Bottle", detail: "Eau de Parfum · 50ml" }
+      };
+    </script>
     
 
     
@@ -1502,11 +1621,11 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
           soldOut: "Sold out",
           unavailable: "Unavailable",
           cartError: "Something went wrong. Please try again.",
-          selectFour: "Select 4 fragrances",
-          addSet: "Confirm my selection",
+          selectFour: "Choose 4 fragrances",
+          addSet: "Add Combo to bag",
           selected: "selected",
-          limitReached: "Your set holds 4 fragrances. Remove one to choose another.",
-          added: "Your discovery set has been added to your bag.",
+          limitReached: "Your Combo holds 4 fragrances. Remove one to choose another.",
+          added: "Your Combo has been added to your bag.",
           remove: "Remove",
           notReady: "These fragrances aren’t set up as products in Shopify yet, so the set can’t be added to the bag. See README section 2.",
           playVideo: "Play video",
@@ -1520,14 +1639,14 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
     <a class="skip-link" href="#MainContent">Skip to content</a>
 
     <div id="shopify-section-topbar" class="shopify-section"><div class="bq-topbar" style="--band: #E4EFE8;">
-  <div class="bq-topbar__left"><a href="#">Contact us</a></div><div class="bq-topbar__right">Build your 4 × 12ml discovery set</div></div>
+  <div class="bq-topbar__left"><a href="#">Contact us</a></div><div class="bq-topbar__right"><a href="#discovery-set">New here? Try all 12 scents — Discovery Set, 12 × 8ml</a></div></div>
 </div><div id="shopify-section-header" class="shopify-section header-wrapper"><site-header class="header" data-header>
   <div class="header__inner container container--wide">
     <button type="button" class="icon-btn header__burger" data-menu-open aria-controls="MenuDrawer" aria-expanded="false" aria-label="Menu"><svg class="icon icon--menu" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8h17M3.5 16h17"/></svg>
 </button>
 
     <nav class="header__nav" aria-label="Primary">
-      <ul class="nav" role="list"><li class="nav__item"><a class="nav__link" href="#">Fragrances</a></li><li class="nav__item"><a class="nav__link" href="#">Discovery set</a></li><li class="nav__item"><a class="nav__link" href="#">Explore</a></li><li class="nav__item"><a class="nav__link" href="#">Our story</a></li><li class="nav__item"><a class="nav__link" href="#">Contact</a></li></ul>
+      <ul class="nav" role="list"><li class="nav__item"><a class="nav__link" href="#fragrances">Fragrances</a></li><li class="nav__item"><a class="nav__link" href="#discovery-set">Discovery Set</a></li><li class="nav__item"><a class="nav__link" href="#combo" data-discovery-open>Combo</a></li><li class="nav__item"><a class="nav__link" href="#">Explore</a></li><li class="nav__item"><a class="nav__link" href="#">Our story</a></li><li class="nav__item"><a class="nav__link" href="#">Contact</a></li></ul>
     </nav>
 
     <a class="header__logo" href="#" aria-label="Velreya"><img class="logo logo--asset" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="velreya-logo-dark" width="493" height="303" alt="Velreya"></a>
@@ -1552,10 +1671,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
       <button type="button" class="icon-btn" data-menu-close aria-label="Close"><svg class="icon icon--close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
 </button>
     </div>
-    <ul class="menu-drawer__list" role="list"><li><a class="menu-drawer__link" href="#">Fragrances</a></li><li><a class="menu-drawer__link" href="#">Discovery set</a></li><li><a class="menu-drawer__link" href="#">Explore</a></li><li><a class="menu-drawer__link" href="#">Our story</a></li><li><a class="menu-drawer__link" href="#">Contact</a></li></ul>
+    <ul class="menu-drawer__list" role="list"><li><a class="menu-drawer__link" href="#fragrances" data-menu-close>Fragrances</a></li><li><a class="menu-drawer__link" href="#discovery-set" data-menu-close>Discovery Set</a></li><li><a class="menu-drawer__link" href="#combo" data-discovery-open>Combo</a></li><li><a class="menu-drawer__link" href="#">Explore</a></li><li><a class="menu-drawer__link" href="#">Our story</a></li><li><a class="menu-drawer__link" href="#">Contact</a></li></ul>
     <div class="menu-drawer__foot">
       
-        <button type="button" class="btn btn--line btn--block" data-discovery-open>Build your discovery set</button><a class="link-quiet" href="#">Log in</a><ul class="social" role="list"><li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon icon--instagram" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>
+        <button type="button" class="btn btn--line btn--block" data-discovery-open>Build your Combo · 4 × 20ml</button><a class="link-quiet" href="#">Log in</a><ul class="social" role="list"><li><a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon icon--instagram" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>
 </a></li></ul>
 
     </div>
@@ -1571,8 +1690,8 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
     <div class="bq-hero__left">
       <span class="bq-hero__bloom"><svg class="bq-orn bq-orn--bloom" viewBox="0 0 60 60" aria-hidden="true" focusable="false"><g fill="currentColor" opacity=".9"><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(0 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(45 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(90 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(135 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(180 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(225 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(270 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(315 30 30)"/></g><circle cx="30" cy="30" r="3" fill="currentColor"/></svg></span>
       <span class="bq-hero__swirl"><svg class="bq-orn bq-orn--swirl" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><path d="M2 40c40-34 92-36 120-4 20 23 6 56-20 50-24-6-18-40 12-46 44-9 84 30 120 58 22 17 52 28 84 22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></span>
-      <div class="bq-hero__copy"><p class="bq-hero__eyebrow" data-hero-line>Twelve Eau de Parfum</p><h1 class="bq-hero__title" data-hero-line>The Art of Being Unforgettable</h1><p class="bq-hero__sub" data-hero-line>Some impressions never fade.</p><div class="bq-hero__ctas" data-hero-line><a class="bq-btn" href="#">Shop now<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
-</a><button type="button" class="bq-link" data-discovery-open>Build a discovery set</button></div>
+      <div class="bq-hero__copy"><p class="bq-hero__eyebrow" data-hero-line>Twelve Eau de Parfum</p><h1 class="bq-hero__title" data-hero-line>The Art of Being Unforgettable</h1><p class="bq-hero__sub" data-hero-line>Some impressions never fade.</p><div class="bq-hero__ctas" data-hero-line><a class="bq-btn" href="#fragrances">Shop now<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
+</a><a class="bq-link" href="#discovery-set">New here? Try all 12 — Discovery Set</a></div>
       </div>
     </div>
     <div class="bq-hero__right" style="--hero-bg: #E8D5C0;"><span class="bq-hero__plinth" aria-hidden="true"></span>
@@ -1596,14 +1715,14 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
           <span class="bq-about__inner" data-parallax="-0.04"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle bq-about__bottle" loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
         </figure>
         <div class="bq-about__copy" data-reveal>
-          <p>Discover our collection of Eau de Parfum and find the fragrance that feels like you — or curate four in miniature with the Discovery Set.</p><a class="bq-btn" href="#">Explore now<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
+          <p>Discover our collection of Eau de Parfum and find the fragrance that feels like you. Try all twelve with the Discovery Set, or choose your four in a Combo.</p><a class="bq-btn" href="#">Explore now<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
 </a></div>
       </div>
     </div>
   </div>
 </section>
 
-</div><div id="shopify-section-best" class="shopify-section"><section class="bq-products">
+</div><div id="shopify-section-best" class="shopify-section"><section class="bq-products" id="fragrances">
   <div class="bq-container">
     <div class="bq-head" data-reveal><span class="bq-tag">Signature scents</span><h2 class="bq-title">Our Fragrances</h2></div>
 
@@ -1613,7 +1732,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Nova</a></h3>
-    <p class="bq-tile__char">Vibrant, fruity, woody, confident</p></div>
+    <p class="bq-tile__char">Vibrant, fruity, woody, confident</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="nova">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #7FA6D1;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="AZURE">
@@ -1621,7 +1743,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Azure</a></h3>
-    <p class="bq-tile__char">Fresh, marine, aromatic, clean</p></div>
+    <p class="bq-tile__char">Fresh, marine, aromatic, clean</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="azure">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #E3A64F;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="SOLARA">
@@ -1629,7 +1754,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Solara</a></h3>
-    <p class="bq-tile__char">Radiant, citrus, fresh, energizing</p></div>
+    <p class="bq-tile__char">Radiant, citrus, fresh, energizing</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="solara">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #D9CBB0;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="BLANC">
@@ -1637,7 +1765,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Blanc</a></h3>
-    <p class="bq-tile__char">Elegant, spiced, floral, woody</p></div>
+    <p class="bq-tile__char">Elegant, spiced, floral, woody</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="blanc">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li></ul></div>
 </section>
@@ -1650,7 +1781,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
 </span>
           <span>
             <span class="bq-feature__title">Discovery Set</span>
-            <span class="bq-feature__text">Any 4 × 12ml</span>
+            <span class="bq-feature__text">All 12 × 8ml</span>
           </span></li><li class="bq-feature"  data-reveal><span class="bq-feature__icon"><svg class="icon icon--lock" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="1.5"/><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3"/></svg>
 </span>
           <span>
@@ -1680,7 +1811,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Rouge</a></h3>
-    <p class="bq-tile__char">Rich, floral, mysterious, sensual</p></div>
+    <p class="bq-tile__char">Rich, floral, mysterious, sensual</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="rouge">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #D9824A;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="EMBER">
@@ -1688,7 +1822,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Ember</a></h3>
-    <p class="bq-tile__char">Warm, spicy, smoky, intense</p></div>
+    <p class="bq-tile__char">Warm, spicy, smoky, intense</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="ember">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #C49A72;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="CUIR">
@@ -1696,7 +1833,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Cuir</a></h3>
-    <p class="bq-tile__char">Leather, aromatic, woody, sophisticated</p></div>
+    <p class="bq-tile__char">Leather, aromatic, woody, sophisticated</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="cuir">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #8FB08A;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="TERRA">
@@ -1704,7 +1844,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Terra</a></h3>
-    <p class="bq-tile__char">Earthy, woody, grounded, fresh</p></div>
+    <p class="bq-tile__char">Earthy, woody, grounded, fresh</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="terra">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #B5C79F;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="VELOUR">
@@ -1712,7 +1855,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Velour</a></h3>
-    <p class="bq-tile__char">Creamy, nutty, soft, gourmand</p></div>
+    <p class="bq-tile__char">Creamy, nutty, soft, gourmand</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="velour">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #E0A838;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="AMBRE">
@@ -1720,7 +1866,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Ambre</a></h3>
-    <p class="bq-tile__char">Sweet, amber, warm, enveloping</p></div>
+    <p class="bq-tile__char">Sweet, amber, warm, enveloping</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="ambre">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #EBD5D0;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="LUMI">
@@ -1728,7 +1877,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Lumi</a></h3>
-    <p class="bq-tile__char">Luminous, fruity, white floral, musky</p></div>
+    <p class="bq-tile__char">Luminous, fruity, white floral, musky</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="lumi">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #A9A2CC;" data-reveal>
   <a class="bq-tile__media" href="#" aria-label="AURA">
@@ -1736,40 +1888,77 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   </a>
   <div class="bq-tile__body">
     <h3 class="bq-tile__name"><a href="#">Aura</a></h3>
-    <p class="bq-tile__char">Soft, refined, musky, modern</p></div>
+    <p class="bq-tile__char">Soft, refined, musky, modern</p>
+    <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
+    <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="aura">Add to bag</button>
+    <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li></ul><div class="bq-center" data-reveal><a class="bq-btn" href="#">View all fragrances<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
 </a></div></div>
 </section>
 
-</div><div id="shopify-section-discovery" class="shopify-section"><section class="bq-disc" style="--panel: #F7F0E3;">
-  <span class="bq-disc__bloom"><svg class="bq-orn bq-orn--bloom" viewBox="0 0 60 60" aria-hidden="true" focusable="false"><g fill="currentColor" opacity=".9"><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(0 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(45 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(90 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(135 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(180 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(225 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(270 30 30)"/><ellipse cx="30" cy="14" rx="3.2" ry="11" transform="rotate(315 30 30)"/></g><circle cx="30" cy="30" r="3" fill="currentColor"/></svg></span>
-  <div class="bq-container bq-disc__grid">
-    <div class="bq-disc__visual" aria-hidden="true"><div class="bq-disc__bottles"><div class="bq-disc__mini" style="--i: 1; --accent: #C5A875;" data-reveal>
-              <span data-parallax="-0.03"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-nova" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
-              <span class="bq-disc__label">NOVA</span>
-            </div><div class="bq-disc__mini" style="--i: 2; --accent: #7FA6D1;" data-reveal>
-              <span data-parallax="-0.07"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
-              <span class="bq-disc__label">AZURE</span>
-            </div><div class="bq-disc__mini" style="--i: 3; --accent: #E3A64F;" data-reveal>
-              <span data-parallax="-0.04"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
-              <span class="bq-disc__label">SOLARA</span>
-            </div><div class="bq-disc__mini" style="--i: 4; --accent: #D9CBB0;" data-reveal>
-              <span data-parallax="-0.08"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-blanc" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
-              <span class="bq-disc__label">BLANC</span>
-            </div></div></div>
-    <span class="bq-disc__divider" aria-hidden="true"></span>
-    <div class="bq-disc__copy" data-reveal><span class="bq-tag">The Discovery Atelier</span><h2 class="bq-title bq-title--left">Four Scents. One Signature.</h2>
-      <p class="bq-disc__text">Curate a personal collection of four 12ml fragrances from our twelve distinctive creations.</p>
-      <ul class="bq-disc__stats" role="list">
-        <li><strong data-count-to="4">4</strong><span>Miniatures</span></li>
-        <li><strong>12ml</strong><span>Each</span></li></ul>
-      <button type="button" class="bq-btn bq-btn--dark" data-discovery-open aria-haspopup="dialog">Build your discovery set<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg>
-</button>
+</div><div id="shopify-section-discovery" class="shopify-section"><section class="vf" id="ways">
+  <div class="bq-container">
+    <div class="bq-head" data-reveal><span class="bq-tag">Ways to shop</span><h2 class="bq-title">Choose how to discover VELREYA</h2><p class="vf__lead">Three formats. The same twelve Eau de Parfum.</p></div>
+    <ul class="vf__cards" role="list">
+      <li class="vf__card" style="--panel: #F7E9EC;" data-reveal>
+        <span class="vf__badge">Start here</span>
+        <div class="vf__vis vf__vis--12" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-nova" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-blanc" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-rouge" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ember" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-cuir" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-terra" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-velour" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-lumi" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-aura" width="669" height="1293" class="bottle vf__mini" loading="lazy" decoding="async" alt=""></div>
+        <div class="vf__body">
+          <p class="vf__size">12 × 8ml <small>all twelve</small></p>
+          <h3 class="vf__name">Discovery Set</h3>
+          <p class="vf__for">New to VELREYA? Try every scent.</p>
+          <ul class="vf__list" role="list"><li>All 12 fragrances included</li><li>Nothing to choose</li><li>Find your favourites at home</li></ul>
+          <p class="vf__price" data-price="discovery"></p>
+          <button type="button" class="bq-btn bq-btn--dark vf__cta" data-bag-add="discovery">Add Discovery Set<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></button>
+        </div>
+      </li>
+      <li class="vf__card" style="--panel: #EAF0F6;" data-reveal>
+        <span class="vf__badge">You choose</span>
+        <div class="vf__vis vf__vis--4" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-rouge" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-terra" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""></div>
+        <div class="vf__body">
+          <p class="vf__size">4 × 20ml <small>your pick</small></p>
+          <h3 class="vf__name">Combo</h3>
+          <p class="vf__for">Know what you like? Pick any four.</p>
+          <ul class="vf__list" role="list"><li>Choose any 4 of the 12</li><li>Travel-friendly 20ml</li><li>A beautiful gift</li></ul>
+          <p class="vf__price" data-price="combo"></p>
+          <button type="button" class="bq-btn vf__cta" data-discovery-open aria-haspopup="dialog">Build your Combo<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></button>
+        </div>
+      </li>
+      <li class="vf__card" style="--panel: #F7F0E3;" data-reveal>
+        <span class="vf__badge">Full size</span>
+        <div class="vf__vis vf__vis--1" aria-hidden="true"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-velour" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""></div>
+        <div class="vf__body">
+          <p class="vf__size">50ml <small>full bottle</small></p>
+          <h3 class="vf__name">Single Bottle</h3>
+          <p class="vf__for">Found your signature? Go full size.</p>
+          <ul class="vf__list" role="list"><li>Any of the 12 fragrances</li><li>Eau de Parfum</li><li>Our signature bottle</li></ul>
+          <p class="vf__price" data-price="single" data-price-prefix="From "></p>
+          <a class="bq-btn vf__cta" href="#fragrances">Shop fragrances<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></a>
+        </div>
+      </li>
+    </ul>
+    <div class="vf__sizes" data-reveal aria-label="Size guide">
+      <p class="vf__sizes-title">Size guide</p>
+      <div class="vf__sz vf__sz--8"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>8ml</span><small>Discovery Set</small></div>
+      <div class="vf__sz vf__sz--20"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>20ml</span><small>Combo</small></div>
+      <div class="vf__sz vf__sz--50"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>50ml</span><small>Single Bottle</small></div>
     </div>
   </div>
 </section>
-
+<section class="vd" id="discovery-set" style="--panel: #F7F0E3;">
+  <div class="bq-container vd__grid">
+    <ul class="vd__minis" role="list" data-reveal><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-nova" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>NOVA</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>AZURE</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>SOLARA</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-blanc" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>BLANC</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-rouge" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>ROUGE</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ember" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>EMBER</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-cuir" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>CUIR</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-terra" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>TERRA</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-velour" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>VELOUR</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>AMBRE</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-lumi" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>LUMI</span></li><li><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-aura" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt=""><span>AURA</span></li></ul>
+    <div class="vd__copy" data-reveal>
+      <span class="bq-tag">Discovery Set</span>
+      <h2 class="bq-title bq-title--left">Try all twelve.<br>Then choose your signature.</h2>
+      <p class="vd__text">Every VELREYA fragrance in an 8ml bottle. Wear each one for a few days, then pick your favourites — nothing to choose, everything included.</p>
+      <ul class="vd__stats" role="list"><li><strong>12</strong><span>Fragrances</span></li><li><strong>8ml</strong><span>Each</span></li><li data-price-stat="discovery"><strong data-price="discovery" data-price-short></strong><span>Price</span></li></ul>
+      <button type="button" class="bq-btn bq-btn--dark" data-bag-add="discovery">Add Discovery Set to bag<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></button>
+      <p class="vd__alt">Already know your favourites? <a href="#combo" data-discovery-open>Build a Combo of 4 × 20ml →</a></p>
+    </div>
+  </div>
+</section>
 </div><div id="shopify-section-categories" class="shopify-section"><section class="bq-cats">
   <div class="bq-container">
     <div class="bq-head" data-reveal><span class="bq-tag">Find your signature</span><h2 class="bq-title">Shop by Character</h2></div>
@@ -1838,7 +2027,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <input id="FooterEmail" type="email" name="contact[email]" required autocomplete="email" placeholder="Your email">
               <button type="submit">Subscribe<svg class="icon icon--arrow-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15.5M14 6.5l5.5 5.5-5.5 5.5"/></svg>
 </button></form><p class="bq-footer__fine">By subscribing you agree to our <a href="#">Privacy policy</a></p></div>
-      <nav class="bq-footer__nav" aria-label="Footer"><ul role="list" ><li><a href="#">All fragrances</a></li><li><a href="#">Discovery set</a></li><li><a href="#">Explore</a></li><li><a href="#">Our story</a></li><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li></ul><ul role="list"><li><a href="#">Shipping policy</a></li><li><a href="#">Refund policy</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Log in</a></li></ul><ul role="list"><li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li></ul></nav>
+      <nav class="bq-footer__nav" aria-label="Footer"><ul role="list" ><li><a href="#fragrances">All fragrances</a></li><li><a href="#discovery-set">Discovery Set</a></li><li><a href="#combo" data-discovery-open>Combo</a></li><li><a href="#">Explore</a></li><li><a href="#">Our story</a></li><li><a href="#">FAQ</a></li><li><a href="#">Contact</a></li></ul><ul role="list"><li><a href="#">Shipping policy</a></li><li><a href="#">Refund policy</a></li><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Log in</a></li></ul><ul role="list"><li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li></ul></nav>
     </div>
     <div class="bq-footer__bottom">
       <span>&copy; 2026 Velreya. All rights reserved.</span></div>
@@ -1859,7 +2048,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
       <p class="cart-empty__title">Your bag is empty</p>
       <a class="btn btn--outline" href="#">Explore fragrances</a>
       
-        <button type="button" class="link-arrow" data-discovery-open>Build your discovery set<svg class="icon icon--arrow-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15.5M14 6.5l5.5 5.5-5.5 5.5"/></svg>
+        <button type="button" class="link-arrow" data-discovery-open>Build your Combo<svg class="icon icon--arrow-right" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15.5M14 6.5l5.5 5.5-5.5 5.5"/></svg>
 </button>
       
     </div></div>
@@ -1871,18 +2060,18 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   <div class="atelier-dialog__inner" data-discovery-target><div id="shopify-section-discovery-builder" class="shopify-section"><discovery-builder class="atl atl--modal" data-needed="4" data-variant-id="" data-bundle-ready="false">
   <header class="atl__head">
     <div>
-      <p class="eyebrow eyebrow--gold eyebrow--sm">The Discovery Atelier</p>
-      <h2 class="atl__title" id="AtelierTitle-modal">Curate your discovery set</h2>
+      <p class="eyebrow eyebrow--gold eyebrow--sm">Combo · 4 × 20ml</p>
+      <h2 class="atl__title" id="AtelierTitle-modal">Build your Combo</h2>
     </div>
     <div class="atl__head-right">
-      <span class="eyebrow atl__headcount" aria-live="polite"><span data-count>0</span> of 4 selected</span><button type="button" class="arrow-btn" data-discovery-close aria-label="Close"><svg class="icon icon--close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      <span class="atl__progress" aria-hidden="true"><i data-prog></i><i data-prog></i><i data-prog></i><i data-prog></i></span><span class="eyebrow atl__headcount" aria-live="polite"><span data-count>0</span> of 4 chosen</span><button type="button" class="arrow-btn" data-discovery-close aria-label="Close"><svg class="icon icon--close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
 </button></div>
   </header>
 
   <div class="atl__builder" data-atl-builder>
     <div class="atl__body">
       <div class="atl__rows" role="group" aria-labelledby="AtelierTitle-modal">
-        <p class="atl__intro">Choose 4 fragrances that speak to you.</p><div class="atl__row" style="--accent: #C5A875; --atmos: #14110a;"
+        <p class="atl__intro">Choose any 4 fragrances, 20ml each.</p><ol class="atl__steps" role="list"><li><b>Step 1</b>Tap “Add” on 4 fragrances</li><li><b>Step 2</b>Check your Combo</li><li><b>Step 3</b>Add Combo to bag</li></ol><div class="atl__row" style="--accent: #C5A875; --atmos: #14110a;"
             data-scent data-index="0" data-id="" data-title="NOVA" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-nova" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
             <button type="button" class="atl__inspect" data-inspect="0" aria-label="View notes for  NOVA">
@@ -1892,7 +2081,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Bergamot, Grapefruit, Pink Pepper</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #7FA6D1; --atmos: #0a1624;"
             data-scent data-index="1" data-id="" data-title="AZURE" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1903,7 +2092,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Marine Accord, Bergamot, Lemon</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #E3A64F; --atmos: #241606;"
             data-scent data-index="2" data-id="" data-title="SOLARA" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1914,7 +2103,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Mandarin, Orange, Bergamot</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #D9CBB0; --atmos: #1f1c17;"
             data-scent data-index="3" data-id="" data-title="BLANC" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-blanc" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1925,7 +2114,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Saffron, Cardamom</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #D98A98; --atmos: #2a0a12;"
             data-scent data-index="4" data-id="" data-title="ROUGE" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-rouge" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1936,7 +2125,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Turkish Rose, Raspberry</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #D9824A; --atmos: #2a1206;"
             data-scent data-index="5" data-id="" data-title="EMBER" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ember" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1947,7 +2136,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Cinnamon, Saffron</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #C49A72; --atmos: #1f130d;"
             data-scent data-index="6" data-id="" data-title="CUIR" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-cuir" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1958,7 +2147,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Cardamom, Bergamot</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #8FB08A; --atmos: #0d1a10;"
             data-scent data-index="7" data-id="" data-title="TERRA" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-terra" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1969,7 +2158,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Grapefruit, Black Pepper</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #B5C79F; --atmos: #161c10;"
             data-scent data-index="8" data-id="" data-title="VELOUR" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-velour" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1980,7 +2169,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Pistachio, Almond, Hazelnut</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #E0A838; --atmos: #271b07;"
             data-scent data-index="9" data-id="" data-title="AMBRE" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -1991,7 +2180,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Vanilla, Pear</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #EBD5D0; --atmos: #221a1a;"
             data-scent data-index="10" data-id="" data-title="LUMI" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-lumi" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -2002,7 +2191,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Pear, Bergamot</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div><div class="atl__row" style="--accent: #A9A2CC; --atmos: #15131f;"
             data-scent data-index="11" data-id="" data-title="AURA" data-available="true">
             <span class="atl__thumb" data-scent-media><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-aura" width="669" height="1293" class="bottle " loading="lazy" decoding="async" alt="VELREYA Eau de Parfum bottle"></span>
@@ -2013,11 +2202,11 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__top">Top: Bergamot, Pink Pepper</span>
             </button>
             <button type="button" class="atl__sel" data-scent-toggle aria-pressed="false"
-              data-label-select="Select" data-label-remove="✓ Selected · Remove" data-label-full="Set is full">Select</button>
+              data-label-select="+ Add" data-label-remove="✓ Added · Remove" data-label-full="Combo is full">+ Add</button>
           </div></div>
 
-      <aside class="atl__side" aria-label="Your discovery set">
-        <p class="eyebrow">Your discovery set</p>
+      <aside class="atl__side" aria-label="Your Combo">
+        <p class="eyebrow">Your Combo · 20ml each</p>
         <ol class="atl__slots" role="list" data-slots style="--needed: 4;"><li class="atl__slot" data-slot>
               <span class="atl__slot-media" data-slot-media></span>
               <button type="button" class="atl__slot-x" data-slot-remove hidden><svg class="icon icon--close" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M18 6 6 18"/></svg>
@@ -2043,6 +2232,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
               <span class="atl__slot-name" data-slot-name></span>
               <span class="eyebrow eyebrow--sm atl__slot-n" data-slot-n>04</span>
             </li></ol>
+        <p class="atl__alt">Not sure yet? <a href="#discovery-set" data-discovery-close>Try all 12 with the Discovery Set (12 × 8ml) →</a></p>
 
         <div class="atl__insp" aria-live="polite"><div class="atl__insp-panel" data-insp-panel style="--accent: #C5A875;">
               <p class="eyebrow eyebrow--sm atl__insp-num">01 — Notes</p>
@@ -2160,13 +2350,13 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
       <div class="atl__bar-left">
         <ol class="atl__minis" role="list" aria-hidden="true"><li data-mini-slot></li><li data-mini-slot></li><li data-mini-slot></li><li data-mini-slot></li></ol>
         <div>
-          <p class="eyebrow eyebrow--sm atl__bar-count"><span data-count>0</span>/4 · 12ml each</p>
-          <p class="atl__bar-price"></p>
+          <p class="eyebrow eyebrow--sm atl__bar-count"><span data-count>0</span> of 4 chosen · 20ml each</p>
+          <p class="atl__bar-price" data-price="combo" data-price-optional></p>
         </div>
       </div>
       <div class="atl__bar-right">
         <p class="atl__error" role="alert" data-error hidden></p>
-        <button type="button" class="btn btn--line atl__cta" data-add-set disabled>Select 4 fragrances</button>
+        <button type="button" class="btn btn--line atl__cta" data-add-set disabled>Choose 4 fragrances</button>
       </div>
     </div>
   </div>
@@ -2174,10 +2364,10 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   <div class="atl__done" data-atl-done hidden>
     <span class="atl__done-glow" aria-hidden="true"></span>
     <p class="eyebrow eyebrow--gold">Your selection</p>
-    <h3 class="display atl__done-title" tabindex="-1">Your discovery set is ready.</h3>
+    <h3 class="display atl__done-title" tabindex="-1">Your Combo is in your bag.</h3>
     <ol class="atl__done-list" role="list" data-done-list></ol>
     <div class="atl__done-ctas">
-      <button type="button" class="btn btn--line" data-discovery-close>Continue exploring</button><button type="button" class="lnk" data-edit-set>Edit set</button>
+      <button type="button" class="btn btn--line" data-discovery-close data-cart-open>View bag</button><button type="button" class="lnk" data-edit-set>Build another Combo</button>
     </div>
   </div>
 </discovery-builder>
@@ -2627,9 +2817,11 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
         li.innerHTML = s ? s.media : '';
       });
       $$('[data-count]', this).forEach((c) => { c.textContent = n; });
+      $$('[data-prog]', this).forEach((p, i) => p.classList.toggle('is-on', i < n));
       if (this.addBtn) {
         this.addBtn.disabled = n !== this.needed;
-        this.addBtn.textContent = n === this.needed ? S.addSet : S.selectFour;
+        const left = this.needed - n;
+        this.addBtn.textContent = left <= 0 ? S.addSet : (n === 0 ? S.selectFour : `Choose ${left} more`);
       }
     }
     showBuilder() {
@@ -2648,7 +2840,7 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
     async submit() {
       if (this.selection.length !== this.needed) return;
       const ids = this.selection.map((x) => x.id);
-      if (window.VelreyaStatic) { const chosen = this.selection.slice(); this.selection = []; this.render(); return this.showDone(chosen); }
+      if (window.VelreyaStatic) { const chosen = this.selection.slice(); if (window.VelreyaBag) window.VelreyaBag.add('combo', chosen.map((c) => c.title)); this.selection = []; this.render(); return this.showDone(chosen); }
       if (!this.bundleReady || !this.variantId || ids.some((id) => !id)) return this.flash(S.notReady);
       if (new Set(ids).size !== ids.length) return this.flash(S.cartError);
       const properties = {};
@@ -3063,6 +3255,99 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
+</script>
+
+<script>
+/* Prices + local bag for the static showcase (no Shopify backend). */
+(() => {
+  const P = window.VelreyaPrices || {};
+  const F = window.VelreyaFormats || {};
+  const fmt = (n) => '₹' + Number(n).toLocaleString('en-IN');
+  const label = (k) => (P[k] == null ? 'Price coming soon' : fmt(P[k]));
+  document.querySelectorAll('[data-price]').forEach((el) => {
+    const k = el.dataset.price;
+    if (P[k] == null && el.hasAttribute('data-price-optional')) { el.textContent = ''; return; }
+    if (el.hasAttribute('data-price-short')) { el.textContent = P[k] == null ? '' : fmt(P[k]); return; }
+    el.textContent = P[k] == null ? label(k) : (el.dataset.pricePrefix || '') + fmt(P[k]);
+  });
+
+  document.querySelectorAll('[data-price-stat]').forEach((el) => { el.hidden = P[el.dataset.priceStat] == null; });
+  if (!window.VelreyaStatic) return;
+  const KEY = 'velreya-bag-v1';
+  const body = document.querySelector('[data-cart-drawer-body]');
+  const emptyHTML = body ? body.innerHTML : '';
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
+  const srcFor = (scent) => { const i = document.querySelector(`img[data-img="bottle-${scent}"]`); return i ? i.src : ''; };
+  let items = [];
+  try { items = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { items = []; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(items)); } catch (e) {} };
+
+  function toast(msg) {
+    const el = document.querySelector('[data-toast]');
+    if (!el) return;
+    el.textContent = msg; el.hidden = false;
+    clearTimeout(toast.t); toast.t = setTimeout(() => { el.hidden = true; }, 3200);
+  }
+
+  function lineHTML(it, i) {
+    const f = F[it.type] || {};
+    let title = f.name, media = '', scents = '';
+    if (it.type === 'single') { title = cap(it.scents[0]); media = `<img src="${srcFor(it.scents[0])}" alt="">`; }
+    if (it.type === 'combo') { media = `<img src="${srcFor(it.scents[0])}" alt=""><b>×4</b>`; scents = it.scents.map(cap).join(' · '); }
+    if (it.type === 'discovery') { media = `<img src="${srcFor('solara')}" alt=""><b>×12</b>`; }
+    const sub = it.type === 'single' ? `${f.name} · 50ml` : f.detail;
+    const price = P[it.type] == null ? '' : fmt(P[it.type] * it.qty);
+    return `<li class="sbag__line" data-i="${i}">
+      <span class="sbag__media">${media}</span>
+      <div><p class="sbag__title">${title}</p><p class="sbag__sub">${sub}</p>${scents ? `<p class="sbag__scents">${scents}</p>` : ''}
+        <div class="sbag__qty"><button type="button" data-sbag-step="-1" aria-label="Decrease quantity">−</button><span>${it.qty}</span><button type="button" data-sbag-step="1" aria-label="Increase quantity">+</button></div></div>
+      <div class="sbag__right"><span>${price}</span><button type="button" class="sbag__rm" data-sbag-remove>Remove</button></div>
+    </li>`;
+  }
+
+  function render() {
+    const count = items.reduce((a, it) => a + it.qty, 0);
+    document.querySelectorAll('.header__count[data-cart-count]').forEach((el) => { el.textContent = count; el.hidden = count === 0; });
+    document.querySelectorAll('[data-cart-count-label]').forEach((el) => { el.textContent = `(${count})`; });
+    if (!body) return;
+    if (!count) { body.innerHTML = emptyHTML; return; }
+    const known = items.every((it) => P[it.type] != null);
+    const total = known ? fmt(items.reduce((a, it) => a + P[it.type] * it.qty, 0)) : 'Shown at checkout';
+    body.innerHTML = `<div class="sbag"><ul class="sbag__lines" role="list">${items.map(lineHTML).join('')}</ul>
+      <div class="sbag__foot"><div class="sbag__total"><span>Subtotal</span><span>${total}</span></div>
+      <button type="button" class="sbag__checkout" data-sbag-checkout>Checkout</button></div></div>`;
+  }
+
+  function add(type, scents) {
+    scents = (scents || []).map((x) => String(x).toLowerCase());
+    const key = type + ':' + scents.slice().sort().join(',');
+    const found = items.find((it) => it.key === key);
+    if (found) found.qty += 1; else items.push({ key, type, scents, qty: 1 });
+    save(); render();
+  }
+  window.VelreyaBag = { add };
+
+  document.addEventListener('click', (e) => {
+    const addBtn = e.target.closest('[data-bag-add]');
+    if (addBtn) {
+      e.preventDefault();
+      const type = addBtn.dataset.bagAdd;
+      add(type, type === 'single' ? [addBtn.dataset.scent] : []);
+      const drawer = document.querySelector('cart-drawer');
+      if (drawer && drawer.open) drawer.open(addBtn);
+      return;
+    }
+    const line = e.target.closest('.sbag__line');
+    if (line) {
+      const it = items[Number(line.dataset.i)];
+      const step = e.target.closest('[data-sbag-step]');
+      if (step && it) { it.qty += Number(step.dataset.sbagStep); if (it.qty < 1) items.splice(items.indexOf(it), 1); save(); render(); return; }
+      if (e.target.closest('[data-sbag-remove]') && it) { items.splice(items.indexOf(it), 1); save(); render(); return; }
+    }
+    if (e.target.closest('[data-sbag-checkout]')) toast('Checkout will be connected when the store goes live.');
+  });
+  render();
+})();
 </script>
 </body>
 </html>
