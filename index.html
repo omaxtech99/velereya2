@@ -1736,6 +1736,29 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   .lx-slot em { font-size: 8.5px; letter-spacing: .16em; }
   .lx-slot--empty i { font-size: 32px; }
 }
+
+/* ===== Single perfume slider ===== */
+.sl { position: relative; }
+.sl__track.bq-grid { display: grid; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 16px) / 4); gap: 16px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding: 10px 0 14px; }
+.sl__track::-webkit-scrollbar { display: none; }
+.sl__track > li { scroll-snap-align: start; }
+.sl__track:focus-visible { outline: 1px solid #A98955; outline-offset: 6px; }
+.sl__foot { display: flex; align-items: center; gap: 28px; margin-top: 26px; }
+.sl__prog { position: relative; flex: 1; height: 1px; background: rgba(169, 137, 85, .3); overflow: hidden; }
+.sl__prog i { position: absolute; top: -1px; left: 0; height: 3px; width: var(--w, 33%); background: #A98955; translate: var(--x, 0) 0; transition: translate .5s cubic-bezier(.16, 1, .3, 1); }
+.sl__nav { display: flex; gap: 10px; }
+.sl__btn { display: grid; place-items: center; width: 52px; height: 52px; border: 1px solid rgba(169, 137, 85, .5); border-radius: 50%; background: #fff; color: #0b0b0b; cursor: pointer; transition: background .4s, color .4s, border-color .4s, opacity .4s; }
+.sl__btn:hover:not(:disabled) { background: #0b0b0b; border-color: #0b0b0b; color: #fff; }
+.sl__btn:disabled { opacity: .35; cursor: default; }
+.sl__cta { display: grid; justify-items: center; gap: 14px; margin-top: clamp(36px, 4vw, 56px); text-align: center; }
+.sl__cta .bq-btn { min-width: 300px; justify-content: center; gap: 12px; }
+.sl__cta p { margin: 0; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: #8a7f72; }
+@media (max-width: 989px) {
+  .sl__track.bq-grid { grid-auto-columns: 44%; gap: 12px; scroll-padding-left: 0; }
+  .sl__foot { margin-top: 18px; gap: 18px; }
+  .sl__btn { width: 44px; height: 44px; }
+  .sl__cta .bq-btn { min-width: 0; width: 100%; }
+}
 </style>
 
     <script>window.VelreyaStatic = true;</script>
@@ -1945,141 +1968,141 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
 
 </div><div id="shopify-section-best" class="shopify-section"><section class="bq-products" id="fragrances">
   <div class="bq-container">
-    <div class="bq-head" data-reveal><span class="bq-tag">The collection</span><h2 class="bq-title">All 12 Fragrances</h2><p class="vq__sub">Full-size 50ml Eau de Parfum. Every one is also in the Discovery Set and Combo.</p></div>
+    <div class="bq-head" data-reveal><span class="bq-tag">Single perfumes · 50ml</span><h2 class="bq-title">All 12 Fragrances</h2><p class="vq__sub">Full-size 50ml Eau de Parfum. Every one is also in the Discovery Set and Combo.</p></div>
 
-    <ul class="bq-grid bq-grid--4" role="list"><li><article class="bq-tile" style="--accent: #C5A875;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="NOVA">
+    <div class="sl" data-slider><ul class="bq-grid sl__track" role="list" data-track tabindex="0" aria-label="All 12 fragrances, scroll sideways"><li><article class="bq-tile" style="--accent: #C5A875;" data-reveal>
+  <a class="bq-tile__media" href="fragrances.html#nova" aria-label="NOVA">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-nova" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="NOVA"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Nova</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#nova">Nova</a></h3>
     <p class="bq-tile__char">Vibrant, fruity, woody, confident</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="nova">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #7FA6D1;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="AZURE">
+  <a class="bq-tile__media" href="fragrances.html#azure" aria-label="AZURE">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-azure" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="AZURE"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Azure</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#azure">Azure</a></h3>
     <p class="bq-tile__char">Fresh, marine, aromatic, clean</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="azure">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #E3A64F;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="SOLARA">
+  <a class="bq-tile__media" href="fragrances.html#solara" aria-label="SOLARA">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-solara" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="SOLARA"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Solara</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#solara">Solara</a></h3>
     <p class="bq-tile__char">Radiant, citrus, fresh, energizing</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="solara">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #D9CBB0;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="BLANC">
+  <a class="bq-tile__media" href="fragrances.html#blanc" aria-label="BLANC">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-blanc" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="BLANC"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Blanc</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#blanc">Blanc</a></h3>
     <p class="bq-tile__char">Elegant, spiced, floral, woody</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="blanc">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #D98A98;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="ROUGE">
+  <a class="bq-tile__media" href="fragrances.html#rouge" aria-label="ROUGE">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-rouge" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="ROUGE"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Rouge</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#rouge">Rouge</a></h3>
     <p class="bq-tile__char">Rich, floral, mysterious, sensual</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="rouge">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #D9824A;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="EMBER">
+  <a class="bq-tile__media" href="fragrances.html#ember" aria-label="EMBER">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ember" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="EMBER"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Ember</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#ember">Ember</a></h3>
     <p class="bq-tile__char">Warm, spicy, smoky, intense</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="ember">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #C49A72;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="CUIR">
+  <a class="bq-tile__media" href="fragrances.html#cuir" aria-label="CUIR">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-cuir" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="CUIR"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Cuir</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#cuir">Cuir</a></h3>
     <p class="bq-tile__char">Leather, aromatic, woody, sophisticated</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="cuir">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #8FB08A;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="TERRA">
+  <a class="bq-tile__media" href="fragrances.html#terra" aria-label="TERRA">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-terra" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="TERRA"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Terra</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#terra">Terra</a></h3>
     <p class="bq-tile__char">Earthy, woody, grounded, fresh</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="terra">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #B5C79F;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="VELOUR">
+  <a class="bq-tile__media" href="fragrances.html#velour" aria-label="VELOUR">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-velour" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="VELOUR"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Velour</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#velour">Velour</a></h3>
     <p class="bq-tile__char">Creamy, nutty, soft, gourmand</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="velour">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #E0A838;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="AMBRE">
+  <a class="bq-tile__media" href="fragrances.html#ambre" aria-label="AMBRE">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-ambre" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="AMBRE"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Ambre</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#ambre">Ambre</a></h3>
     <p class="bq-tile__char">Sweet, amber, warm, enveloping</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="ambre">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #EBD5D0;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="LUMI">
+  <a class="bq-tile__media" href="fragrances.html#lumi" aria-label="LUMI">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-lumi" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="LUMI"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Lumi</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#lumi">Lumi</a></h3>
     <p class="bq-tile__char">Luminous, fruity, white floral, musky</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="lumi">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
 </li><li><article class="bq-tile" style="--accent: #A9A2CC;" data-reveal>
-  <a class="bq-tile__media" href="#" aria-label="AURA">
+  <a class="bq-tile__media" href="fragrances.html#aura" aria-label="AURA">
     <span class="bq-tile__halo" aria-hidden="true"></span><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-img="bottle-aura" width="669" height="1293" class="bottle bq-tile__bottle" loading="lazy" decoding="async" alt="AURA"><span class="bq-tile__cta" aria-hidden="true">View fragrance</span>
   </a>
   <div class="bq-tile__body">
-    <h3 class="bq-tile__name"><a href="#">Aura</a></h3>
+    <h3 class="bq-tile__name"><a href="fragrances.html#aura">Aura</a></h3>
     <p class="bq-tile__char">Soft, refined, musky, modern</p>
     <p class="bq-tile__meta"><span class="bq-size">50ml</span><span class="bq-tile__price" data-price="single" data-price-optional></span></p>
     <button type="button" class="bq-tile__add" data-bag-add="single" data-scent="aura">Add to bag</button>
     <p class="bq-tile__also">Also in <a href="#combo" data-discovery-open>Combo</a> &amp; <a href="#discovery-set">Discovery Set</a></p></div>
 </article>
-</li></ul></div>
+</li></ul><div class="sl__foot"><span class="sl__prog" aria-hidden="true"><i data-prog></i></span><div class="sl__nav"><button type="button" class="sl__btn" data-dir="-1" aria-label="Previous fragrances"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button><button type="button" class="sl__btn" data-dir="1" aria-label="Next fragrances"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button></div></div></div><div class="sl__cta" data-reveal><a class="bq-btn bq-btn--dark" href="fragrances.html">Explore single perfumes<svg class="bq-arrow" viewBox="0 0 14 14" width="12" height="12" aria-hidden="true" focusable="false"><path d="M3 11 11 3M5 3h6v6" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="square"/></svg></a><p>Discover each fragrance in detail</p></div></div>
 </section>
 
 </div><div id="shopify-section-features" class="shopify-section"><section class="bq-features" style="--band: #E4EFE8;">
@@ -3498,6 +3521,8 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
     save(); render();
   }
   window.VelreyaBag = { add };
+  window.addEventListener('pageshow', (e) => { if (e.persisted) { try { items = JSON.parse(localStorage.getItem(KEY)) || []; } catch (err) { items = []; } render(); } });
+  if (location.hash === '#bag') setTimeout(() => { const d = document.querySelector('cart-drawer'); if (d && d.open) d.open(); }, 400);
 
   document.addEventListener('click', (e) => {
     const addBtn = e.target.closest('[data-bag-add]');
@@ -3534,6 +3559,26 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   const sync = () => bar.classList.toggle('is-on', pastHero && !atFoot);
   new IntersectionObserver(([e]) => { pastHero = !e.isIntersecting; sync(); }).observe(hero);
   if (foot) new IntersectionObserver(([e]) => { atFoot = e.isIntersecting; sync(); }).observe(foot);
+})();
+</script>
+
+<script>
+(function () {
+  document.querySelectorAll('[data-slider]').forEach(function (sl) {
+    var t = sl.querySelector('[data-track]'), bar = sl.querySelector('[data-prog]'), btns = sl.querySelectorAll('[data-dir]');
+    function step() { var li = t.querySelector('li'); return li ? (li.getBoundingClientRect().width + parseFloat(getComputedStyle(t).columnGap || 0)) * Math.max(1, Math.round(t.clientWidth / li.getBoundingClientRect().width)) : t.clientWidth; }
+    function upd() {
+      var max = t.scrollWidth - t.clientWidth, p = max > 0 ? t.scrollLeft / max : 0, w = t.clientWidth / t.scrollWidth;
+      bar.style.setProperty('--w', (w * 100) + '%');
+      bar.style.setProperty('--x', (p * (1 - w) / w * 100) + '%');
+      btns[0].disabled = t.scrollLeft < 4; btns[1].disabled = t.scrollLeft > max - 4;
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { t.scrollBy({ left: step() * Number(b.dataset.dir), behavior: 'smooth' }); }); });
+    t.addEventListener('scroll', function () { requestAnimationFrame(upd); }, { passive: true });
+    t.addEventListener('scroll', function () { t.querySelectorAll('[data-reveal]:not(.is-in)').forEach(function (el) { el.classList.add('is-in'); }); }, { passive: true, once: true });
+    window.addEventListener('resize', upd);
+    upd();
+  });
 })();
 </script>
 </body>
