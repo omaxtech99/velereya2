@@ -1758,6 +1758,14 @@ input:checked + .pill { border-color: #000; background: var(--bq-cream); }
   .sl__btn { width: 44px; height: 44px; }
   .sl__cta .bq-btn { min-width: 0; width: 100%; }
 }
+
+/* hero flows straight into the Discovery Set */
+#shopify-section-hero .bq-hero { margin-bottom: 20px; }
+#shopify-section-discovery .lx-disc { padding-top: clamp(68px, 7vw, 104px); }
+@media (max-width: 989px) {
+  #shopify-section-hero .bq-hero { margin-bottom: 0; }
+  #shopify-section-discovery .lx-disc { padding-top: 52px; border-top: 1px solid rgba(169, 137, 85, .22); }
+}
 </style>
 
     <script>window.VelreyaStatic = true;</script>
